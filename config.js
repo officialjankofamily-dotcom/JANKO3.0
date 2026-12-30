@@ -10,8 +10,8 @@ const SHOP = {
   // gid: open the tab in Google Sheets and copy the number after gid= in the web address.
   tabs: [
     { name: "English", gid: "0" },
-    { name: "Japanese", gid: "753397677" },
-    { name: "Chinese", gid: "109628634" },
+    { name: "Japanese", gid: "https://docs.google.com/spreadsheets/d/18I9ziUVPKT5g3JJK_lrBEnhtLhvJxhIjSH4-2s6DlCA/edit?gid=753397677#gid=753397677" },
+    { name: "Chinese", gid: "https://docs.google.com/spreadsheets/d/18I9ziUVPKT5g3JJK_lrBEnhtLhvJxhIjSH4-2s6DlCA/edit?gid=109628634#gid=109628634" },
   ],
 
   // Your logo file, for example "images/logo.png". Empty shows the shop name.
